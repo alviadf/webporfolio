@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alvia Dwi Fitriana | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <span class="loader-text">A</span>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-text">Alvia</span>
+                <span class="logo-dot">.</span>
+            </a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#organization" class="nav-link">Organization</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <i class="fas fa-moon" id="themeIcon"></i>
+            </button>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-gradient"></div>
+        <div class="hero-content">
+            <div class="hero-badge" data-animate="fadeUp">
+                <i class="fas fa-star"></i> Welcome to my Portfolio
+            </div>
+            <h1 class="hero-title" data-animate="fadeUp" data-delay="100">
+                Hi, I'm <span class="highlight">Alvia Dwi Fitriana</span>
+            </h1>
+            <div class="hero-subtitle" data-animate="fadeUp" data-delay="200">
+                <span class="typing-text" id="typing"></span>
+                <span class="typing-cursor">|</span>
+            </div>
+            <p class="hero-description" data-animate="fadeUp" data-delay="300">
+                Accounting Graduate | Audit Enthusiast | Finance Enthusiast
+            </p>
+            <div class="hero-buttons" data-animate="fadeUp" data-delay="400">
+                <a href="#about" class="btn btn-primary">
+                    <span>Explore More</span>
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <span>Get in Touch</span>
+                    <i class="fas fa-paper-plane"></i>
+                </a>
+                <a href="CV-Alvia.pdf" target="_blank" class="btn btn-secondary">
+                    <span>Download CV</span>
+                    <i class="fas fa-file-pdf"></i>
+                </a>
+            </div>
+            <div class="hero-stats" data-animate="fadeUp" data-delay="500">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Internships</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Organizations</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="3.56" data-decimals="2">0</span>
+                    <span class="stat-label">GPA Score</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header" data-animate="fadeUp">
+                <span class="section-tag">Introduction</span>
+                <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-image" data-animate="fadeRight">
+                    <div class="image-wrapper">
+                        <div class="image-placeholder">
+                            <img src="foto-profil.jpg" alt="Foto Profil Saya">
+                            <span> Alvia Dwi Fitriana</span>
+                        </div>
+                        <div class="image-decoration"></div>
+                        <div class="image-dots"></div>
+                    </div>
+                </div>
+                <div class="about-content" data-animate="fadeLeft">
+                    <h3 class="about-subtitle">Accounting Graduate & Finance Enthusiast</h3>
+                    <p class="about-text">
+                        I am a graduate in Accounting at <strong>Diponegoro University</strong> with an enthusiastic and passionate approach to learning new things. I am detail-oriented and highly motivated to continue learning and growing in the fields of <strong>accounting, auditing, and finance</strong>.
+                    </p>
+                    <p class="about-text">
+                        Proven ability to work collaboratively in fast-paced environments through internships and university projects. Passionate about continuous learning and committed to bringing accuracy, integrity, and efficiency to every task.
+                    </p>
+                    <p class="about-text">
+                        I am seeking to contribute meaningfully to a professional finance or accounting environment and to advance within a reputable organization. I look forward to challenging myself and growing through future work experiences.
+                    </p>
+                    <div class="about-info-grid">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="info-label">Location</span>
+                                <span class="info-value">Jakarta, Indonesia</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <span class="info-label">Degree</span>
+                                <span class="info-value">Bachelor of Accounting</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span class="info-label">Email</span>
+                                <span class="info-value">alvia.dwifitriana@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <span class="info-label">Phone</span>
+                                <span class="info-value">085747725605</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education" id="education">
+        <div class="container">
+            <div class="section-header" data-animate="fadeUp">
+                <span class="section-tag">Academic Background</span>
+                <h2 class="section-title">My <span class="highlight">Education</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="education-card" data-animate="fadeUp" data-delay="200">
+                <div class="edu-icon">
+                    <i class="fas fa-university"></i>
+                </div>
+                <div class="edu-content">
+                    <div class="edu-header">
+                        <h3>Universitas Diponegoro</h3>
+                        <span class="edu-date"><i class="fas fa-calendar-alt"></i> August 2019 – September 2025</span>
+                    </div>
+                    <h4 class="edu-degree">Bachelor of Accounting</h4>
+                    <div class="edu-gpa">
+                        <div class="gpa-badge">
+                            <i class="fas fa-award"></i>
+                            GPA: <strong>3.56 / 4.0</strong>
+                        </div>
+                        <div class="gpa-bar">
+                            <div class="gpa-fill" data-width="89"></div>
+                        </div>
+                    </div>
+                    <div class="edu-thesis">
+                        <i class="fas fa-book-open"></i>
+                        <div>
+                            <span class="thesis-label">Final Project:</span>
+                            <p>The Effect of Land and Building Tax (PBB-P2), Land Acquisition Tax (BPHTB), and Groundwater Tax on Local Revenue</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header" data-animate="fadeUp">
+                <span class="section-tag">Career Path</span>
+                <h2 class="section-title">Work <span class="highlight">Experience</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline">
+                <!-- OJK -->
+                <div class="timeline-item" data-animate="fadeUp">
+                    <div class="timeline-dot">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Otoritas Jasa Keuangan (OJK)</h3>
+                                <h4>Internal Auditor Assistant Intern</h4>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Jakarta</span>
+                                <span class="timeline-date"><i class="fas fa-calendar-alt"></i> Nov 2025 – Present</span>
+                                <span class="timeline-badge current">Current</span>
+                            </div>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Supported Internal Control over Financial Reporting (ICoFR) implementation activities within the Internal Audit function</li>
+                            <li>Assisted in preparing Test of Effectiveness (ToE) working papers accros control sycles and supported in drafting of ICoFR reports</li>
+                            <li>Assisted in reviewing ToD, ELC, ToE, and ITGC Line III testing documentation before submission to BPK</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Internal Audit</span>
+                            <span>ICoFR</span>
+                            <span>Financial Reporting</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PT Angkasa Pura -->
+                <div class="timeline-item" data-animate="fadeUp" data-delay="200">
+                    <div class="timeline-dot">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>PT Angkasa Pura I (Persero)</h3>
+                                <h4>Accounting and Finance Intern</h4>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Semarang</span>
+                                <span class="timeline-date"><i class="fas fa-calendar-alt"></i> Feb 2022 – Mar 2022</span>
+                            </div>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Assisted in preparing management reports by checking the nominal stated in the report</li>
+                            <li>Conducted in checking 50+ cash/bank vouchers related to nominal amounts, posting date adjustments, and verification</li>
+                            <li>Assembled cash receipts and built the recapitulation</li>
+                            <li>Assisted in archiving 50+ transactions based on subsidiaries and partner companies</li>
+                            <li>Assisted in Tax, Accounts Receivable (AR), Asset, and Cash of business cycle</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Finance</span>
+                            <span>Accounting</span>
+                            <span>Tax</span>
+                            <span>AR</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Inspektorat -->
+                <div class="timeline-item" data-animate="fadeUp" data-delay="400">
+                    <div class="timeline-dot">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Inspektorat Kabupaten Temanggung</h3>
+                                <h4>Auditor Assistant Intern</h4>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Temanggung</span>
+                                <span class="timeline-date"><i class="fas fa-calendar-alt"></i> Jan 2022</span>
+                            </div>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Assisted in conducting internal audits of local government agencies to ensure compliance with financial regulations and standards</li>
+                            <li>Participated in field inspections and data collection for performance and financial audits</li>
+                            <li>Gained hands-on experience in government auditing procedures and public sector financial management</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Government Audit</span>
+                            <span>Compliance</span>
+                            <span>Public Sector</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Organization Section -->
+    <section class="section organization" id="organization">
+        <div class="container">
+            <div class="section-header" data-animate="fadeUp">
+                <span class="section-tag">Leadership</span>
+                <h2 class="section-title">Organization <span class="highlight">Experience</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="org-grid">
+                <!-- KSPM Vice Director -->
+                <div class="org-card" data-animate="fadeUp">
+                    <div class="org-card-header">
+                        <div class="org-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="org-period">
+                            <i class="fas fa-calendar-alt"></i> Aug 2020 – Jul 2021
+                        </div>
+                    </div>
+                    <h3 class="org-name">Kelompok Studi Pasar Modal (KSPM)</h3>
+                    <h4 class="org-role">Vice Director of Finance</h4>
+                    <ul class="org-details">
+                        <li>Managed and analyzed financial flow between campus and KSPM's event and program</li>
+                        <li>Reported financial flow to provide transparency of event costs</li>
+                        <li>Monitored event budget to maximize success</li>
+                        <li>Supported KSPM's events by providing funds following rules</li>
+                    </ul>
+                </div>
+
+                <!-- PAMUDI -->
+                <div class="org-card" data-animate="fadeUp" data-delay="200">
+                    <div class="org-card-header">
+                        <div class="org-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="org-period">
+                            <i class="fas fa-calendar-alt"></i> Jun 2020 – Jun 2021
+                        </div>
+                    </div>
+                    <h3 class="org-name">Paguyuban Mahasiswa Undip Solo (PAMUDI)</h3>
+                    <h4 class="org-role">General Treasurer</h4>
+                    <ul class="org-details">
+                        <li>Budgeting for all divisions including Try Out Akbar Surakarta</li>
+                        <li>Designed and managed the organization's financial distribution flow</li>
+                        <li>Prepared and submitted financial reports periodically</li>
+                    </ul>
+                </div>
+
+                <!-- KSPM Staff -->
+                <div class="org-card" data-animate="fadeUp" data-delay="400">
+                    <div class="org-card-header">
+                        <div class="org-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="org-period">
+                            <i class="fas fa-calendar-alt"></i> Oct 2019 – Aug 2020
+                        </div>
+                    </div>
+                    <h3 class="org-name">Kelompok Studi Pasar Modal (KSPM)</h3>
+                    <h4 class="org-role">Staff of Event</h4>
+                    <ul class="org-details">
+                        <li>Led KSPM's largest event, Diponegoro Capital Market Days (DCMD) as Finance Director</li>
+                        <li>Successfully organized three major events online for the first time</li>
+                        <li>Coordinated with eight divisions to ensure smooth event execution</li>
+                        <li>1st Winner Internal Trading Competition (May 2020)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header" data-animate="fadeUp">
+                <span class="section-tag">Competencies</span>
+                <h2 class="section-title">Skills & <span class="highlight">Certifications</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category" data-animate="fadeUp">
+                    <div class="skill-category-header">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Microsoft Office</h3>
+                    </div>
+                    <div class="office-skills">
+                        <div class="office-skill-tag">
+                            <i class="fas fa-file-word"></i>
+                            <span>Microsoft Word</span>
+                        </div>
+                        <div class="office-skill-tag">
+                            <i class="fas fa-file-excel"></i>
+                            <span>Microsoft Excel</span>
+                        </div>
+                        <div class="office-skill-tag">
+                            <i class="fas fa-file-powerpoint"></i>
+                            <span>Microsoft PowerPoint</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category" data-animate="fadeUp" data-delay="200">
+                    <div class="skill-category-header">
+                        <i class="fas fa-language"></i>
+                        <h3>Language Proficiency</h3>
+                    </div>
+
+                <a href="Toefl-Alvia.pdf" target="_blank" class="cert-link">
+                    <div class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="cert-info">
+                            <h4>TOEFL Prediction Test</h4>
+                            <p>Seu's Prediction Test for the TOEFL</p>
+                            <div class="cert-score">
+                                <span class="score-number">560</span>
+                                <span class="score-label">Score</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                    <div class="skill-category-header" style="margin-top: 2rem;">
+                        <i class="fas fa-briefcase"></i>
+                        <h3>Professional Skills</h3>
+                    </div>
+                    <div class="professional-skills">
+                        <span class="pro-skill-tag">Financial Reporting</span>
+                        <span class="pro-skill-tag">Internal Audit</span>
+                        <span class="pro-skill-tag">Budgeting</span>
+                        <span class="pro-skill-tag">Financial Analysis</span>
+                        <span class="pro-skill-tag">Team Leadership</span>
+                        <span class="pro-skill-tag">Attention to Detail</span>
+                        <span class="pro-skill-tag">Time Management</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-animate="fadeUp">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Contact <span class="highlight">Me</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info" data-animate="fadeRight">
+                    <h3>Let's Connect!</h3>
+                    <p>I'm always open to new opportunities and connections. Feel free to reach out if you'd like to discuss anything!</p>
+                    <div class="contact-cards">
+                        <a href="mailto:alvia.dwifitriana@gmail.com" class="contact-card">
+                            <div class="contact-card-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <span class="contact-card-label">Email</span>
+                                <span class="contact-card-value">alvia.dwifitriana@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:085747725605" class="contact-card">
+                            <div class="contact-card-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <span class="contact-card-label">Phone</span>
+                                <span class="contact-card-value">085747725605</span>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/alvia-dwi-fitriana-491ab3230" target="_blank" class="contact-card">
+                            <div class="contact-card-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <div>
+                                <span class="contact-card-label">LinkedIn</span>
+                                <span class="contact-card-value">Alvia Dwi Fitriana</span>
+                            </div>
+                        </a>
+                        <a href="#" class="contact-card">
+                            <div class="contact-card-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <span class="contact-card-label">Location</span>
+                                <span class="contact-card-value">Jakarta, Indonesia</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,40 C150,80 350,0 500,40 C650,80 800,20 1000,50 C1200,80 1350,30 1440,50 L1440,100 L0,100 Z" fill="currentColor"/>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">Alvia</span><span class="logo-dot">.</span>
+                </div>
+                <p class="footer-text">Accounting Graduate | Finance Enthusiast</p>
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/alvia-dwi-fitriana-491ab3230" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:alvia.dwifitriana@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:085747725605" class="social-link">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Alvia Dwi Fitriana. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#hero" class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
